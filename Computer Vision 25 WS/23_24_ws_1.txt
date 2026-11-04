@@ -1,0 +1,27 @@
+01) Write down the matrix of similarity ambiguity in the context of structure from motion. How many degrees of freedom has it? (3pts)
+02) Write down the matrix for an  orthographic projection. (2pts)
+03) What are the knowns and unknowns for projective structure from motion? (3pts)
+04) How many views do you need for projective struture from motion if there are 13 points? Write down the general equation for m views and n points. (4pts)
+05) Given the fundamental matrix F. How are the extrinsic parameters of the second camera computed? (4pts)
+06) Write down the cross product a x b as matrix multiplication. (4pts)
+07) Describe the main steps for sequential projective structure from motion. (5pts)
+08) Describe the duality between shape and trajectory factorization. How do the matrices differ? (4pts)
+09) In the case of trajectory factorization. How are the basis shapes estimated or defined? (2pts)
+10) What assumptions are made fro the trajectory factorization? (2pts)
+11) Given two rectified images from calibrated stereo rig. How is the disparity computed? Write the relation of disparity and depth as equation. (4pts)
+12) Write down the equation fro Gamma correction. For what is it used? (2pts)
+13) Proof that histogram equalization makes the cumulative distribution function linear. (5pts)
+14) Add the weights of the convolution kernel that have been used to filter the image? (2pts)
+15) Proof that any linear shift-invariat operator T can be represented as convolution. (5pts)
+16) Write down the equation of a bilateral filter. (5pts)
+17) Is the bilateral filter a convolution? Explain why or why not. (2pts)
+18) The image is filterd by a 3x3 median filter with clamping for border padding. What are the values of each pixel after padding and after filtering. (5pts)
+20-30-20
+10-40-30
+50-50-10
+19) Describe the steps of the Hough transform algorithm for detecting circles with estimated gradient using pseudo-code. (5pts)
+20) Draw the shape in the Hough space for a single edge pixel (detecting circles with estimated gradient). (2pts)
+21) Describe the steps of spectral clustering with k>2 using pseudo-code. (5pts)
+
+Total: 75pts
+Total-Time: 120 Min
